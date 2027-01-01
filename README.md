@@ -73,81 +73,81 @@ The global Identity and Access Management (IAM) and Universal Directory market i
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise open-source Identity and Access Management (IAM) server featuring a built-in user directory, LDAP/Active Directory federation, OIDC/SAML, and fine-grained RBAC.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open-source authentication and authorization server providing SSO and 2FA backed by LDAPv3 or file-based user directories.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible, modern open-source Identity Provider offering a unified user/group directory, built-in LDAP and RADIUS Outposts, and SCIM 2.0 provisioning.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native, headless user management and identity directory powered by customizable JSON Schemas for user profiles, credentials, and multi-factor flows.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first open-source IAM and user directory platform built on Casbin with multi-organization hierarchies, LDAP sync, and OAuth/OIDC/SAML support.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source customer and workforce identity directory providing RBAC, multi-tenant organizations, Management APIs, and OIDC/OAuth 2.1 authentication.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Cloud-native open-source identity platform built on event sourcing with multi-tenant organizations, audit-ready user directories, and OIDC/SAML/OAuth2 support.
 
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   Open-source OpenID Connect (OIDC) identity andfederation service that acts as a portal to LDAP, SAML, and external identity directories.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Modern, security-hardened identity management platform written in Rust providing a native directory, POSIX UID/GID accounts, SSH key distribution, RADIUS, and OAuth2/OIDC.
 
-- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
+- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub_Stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
   Lightweight, opinionated authentication server written in Rust featuring a simplified LDAP interface, GraphQL API, and clean web UI for self-hosted environments.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   High-performance, flexible authorization/permission engine inspired by Google Zanzibar, ideal for pairing with universal user directories.
 
-- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
+- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers)  
   Industry-standard open-source RADIUS server bridging universal LDAP and Active Directory user directories to Wi-Fi (802.1X), VPN, and network switch authentication.
 
-- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
+- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub_Stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
   Full-featured open-source Active Directory Domain Controller implementing LDAP, Kerberos KDC, SMB/CIFS, Group Policy Objects (GPOs), and DNS.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Integrated Linux security and identity management domain uniting 389 Directory Server, MIT Kerberos, Dogtag PKI, DNS, sudo, and HBAC policies.
 
-- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
+- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub_Stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
   Foundational, high-performance open-source implementation of the Lightweight Directory Access Protocol (LDAPv3) supporting multi-master replication, custom schemas, and overlays.
 
-- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
+- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub_Stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
   Enterprise-grade open-source LDAPv3 server (upstream for Red Hat Directory Server) offering multi-supplier replication, dynamic schema updates, and high concurrency.
 
-- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Comprehensive open-source Identity Governance and Administration (IGA) engine acting as a meta-directory to reconcile and synchronize identities across HR, LDAP, and apps.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Open-source enterprise digital identity manager providing centralized directory synchronization, role provisioning, and connectors for LDAP, Active Directory, and SQL.
 
-- **[Apache Directory Server (ApacheDS)](https://github.com/apache/directory-server)** [![GitHub stars](https://img.shields.io/github/stars/apache/directory-server?style=social&color=white)](https://github.com/apache/directory-server/stargazers)  
+- **[Apache Directory Server (ApacheDS)](https://github.com/apache/directory-server)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/directory-server?style=social&color=white)](https://github.com/apache/directory-server/stargazers)  
   Extensible, embeddable open-source LDAPv3 and Kerberos server written in Java, paired with Apache Directory Studio for visual schema and entry browsing.
 
-- **[SSSD (System Security Services Daemon)](https://github.com/SSSD/sssd)** [![GitHub stars](https://img.shields.io/github/stars/SSSD/sssd?style=social&color=white)](https://github.com/SSSD/sssd/stargazers)  
+- **[SSSD (System Security Services Daemon)](https://github.com/SSSD/sssd)** [![GitHub_Stars](https://img.shields.io/github/stars/SSSD/sssd?style=social&color=white)](https://github.com/SSSD/sssd/stargazers)  
   Essential Linux client daemon connecting hosts to central LDAP, FreeIPA, and Active Directory domains with offline credential caching and sudo/SSH key lookup.
 
-- **[OpenDJ (Open Identity Platform)](https://github.com/OpenIdentityPlatform/OpenDJ)** [![GitHub stars](https://img.shields.io/github/stars/OpenIdentityPlatform/OpenDJ?style=social&color=white)](https://github.com/OpenIdentityPlatform/OpenDJ/stargazers)  
+- **[OpenDJ (Open Identity Platform)](https://github.com/OpenIdentityPlatform/OpenDJ)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenIdentityPlatform/OpenDJ?style=social&color=white)](https://github.com/OpenIdentityPlatform/OpenDJ/stargazers)  
   Community-maintained open-source LDAPv3 directory server fork featuring REST-to-LDAP gateways, multi-master replication, and high-throughput read/write scaling.
 
-- **[Gluu Server / Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers)  
+- **[Gluu Server / Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub_Stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers)  
   Cloud-native open-source IAM and digital identity platform supporting pluggable persistence backends, SCIM 2.0 user directories, and OAuth/OIDC federation.
 
-- **[LemonLDAP::NG](https://github.com/LemonLDAPNG/lemonldap-ng)** [![GitHub stars](https://img.shields.io/github/stars/LemonLDAPNG/lemonldap-ng?style=social&color=white)](https://github.com/LemonLDAPNG/lemonldap-ng/stargazers)  
+- **[LemonLDAP::NG](https://github.com/LemonLDAPNG/lemonldap-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/LemonLDAPNG/lemonldap-ng?style=social&color=white)](https://github.com/LemonLDAPNG/lemonldap-ng/stargazers)  
   Mature open-source WebSSO, access management, and identity federation portal backed by LDAP, SQL, or Active Directory user stores.
 
 ### ✨ Additional Strong Open-Source Options
 
-- **[Apache Directory Studio](https://github.com/apache/directory-studio)** [![GitHub stars](https://img.shields.io/github/stars/apache/directory-studio?style=social&color=white)](https://github.com/apache/directory-studio/stargazers) for a cross-platform desktop LDAP browser, schema editor, and LDIF management tool.
-- **[LAM (LDAP Account Manager)](https://github.com/LDAPAccountManager/lam)** [![GitHub stars](https://img.shields.io/github/stars/LDAPAccountManager/lam?style=social&color=white)](https://github.com/LDAPAccountManager/lam/stargazers) for a web-based frontend to manage users, groups, Samba/Posix accounts, and self-service password resets in OpenLDAP.
-- **[phpLDAPadmin](https://github.com/leenooks/phpLDAPadmin)** [![GitHub stars](https://img.shields.io/github/stars/leenooks/phpLDAPadmin?style=social&color=white)](https://github.com/leenooks/phpLDAPadmin/stargazers) for a classic, lightweight web administration interface for inspecting and editing LDAP directory trees.
-- **[PWM](https://github.com/pwm-project/pwm)** [![GitHub stars](https://img.shields.io/github/stars/pwm-project/pwm?style=social&color=white)](https://github.com/pwm-project/pwm/stargazers) for an open-source self-service password reset, challenge-response, and user activation portal for LDAP directories.
+- **[Apache Directory Studio](https://github.com/apache/directory-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/directory-studio?style=social&color=white)](https://github.com/apache/directory-studio/stargazers) for a cross-platform desktop LDAP browser, schema editor, and LDIF management tool.
+- **[LAM (LDAP Account Manager)](https://github.com/LDAPAccountManager/lam)** [![GitHub_Stars](https://img.shields.io/github/stars/LDAPAccountManager/lam?style=social&color=white)](https://github.com/LDAPAccountManager/lam/stargazers) for a web-based frontend to manage users, groups, Samba/Posix accounts, and self-service password resets in OpenLDAP.
+- **[phpLDAPadmin](https://github.com/leenooks/phpLDAPadmin)** [![GitHub_Stars](https://img.shields.io/github/stars/leenooks/phpLDAPadmin?style=social&color=white)](https://github.com/leenooks/phpLDAPadmin/stargazers) for a classic, lightweight web administration interface for inspecting and editing LDAP directory trees.
+- **[PWM](https://github.com/pwm-project/pwm)** [![GitHub_Stars](https://img.shields.io/github/stars/pwm-project/pwm?style=social&color=white)](https://github.com/pwm-project/pwm/stargazers) for an open-source self-service password reset, challenge-response, and user activation portal for LDAP directories.
 
 ---
 
